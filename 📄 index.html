@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>المجال الإدراكي - الألوان</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة البداية -->
+<div id="startScreen" class="screen active">
+  <h1 class="color-title">المجال الإدراكي - الألوان </h1>
+  <button id="startBtn">ابدأ</button>
+</div>
+
+<!-- شاشة اللعب -->
+<div id="gameScreen" class="screen">
+  <div id="imagesContainer"></div>
+
+  <video id="fareedRight" muted></video>
+  <audio id="audio"></audio>
+</div>
+
+<!-- شاشة النهاية -->
+<div id="endScreen" class="screen">
+  <video id="fareedBig" autoplay muted
+    src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/fareed%20clab.mp4">
+  </video>
+
+  <audio id="clapSound"
+    src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/clab.mp3">
+  </audio>
+
+  <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+
+  <button onclick="location.reload()">إنهاء اللعب</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  background: #f2faff;
+  font-family: Arial;
+  text-align: center;
+}
+
+/* الشاشات */
+.screen {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+}
+
+.screen.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* عنوان ملوّن ومنعش */
+.color-title {
+  font-size: 44px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #4CAF50, #FF9800, #03A9F4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 35px;
+}
+
+/* الأزرار */
+button {
+  font-size: 26px;
+  padding: 18px 55px;
+  border-radius: 22px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+/* الصور */
+#imagesContainer {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-img {
+  width: 200px; /* حجم صغير/متوسط */
+  cursor: pointer;
+}
+
+/* فريد أثناء اللعب */
+#fareedRight {
+  position: absolute;
+  right: 10px;
+  bottom: 20px;
+  width: 110px;
+}
+
+/* فريد في النهاية */
+#fareedBig {
+  width: 320px;
+}
+
+/* نجوم */
+.stars {
+  font-size: 42px;
+  margin: 20px;
+}
+
+/* مؤثرات الخطأ */
+.flash {
+  animation: flash 0.3s 3;
+}
+
+.shake {
+  animation: shake 0.3s 3;
+}
+
+@keyframes flash {
+  0% { background: white; }
+  50% { background: #ff4d4d; }
+  100% { background: white; }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-10px); }
+  100% { transform: translateX(0); }
+}
